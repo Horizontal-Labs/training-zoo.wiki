@@ -17,4 +17,4 @@ The [IBM Debater® Claim Stance Dataset](https://research.ibm.com/haifa/dept/vst
 ## Argument / Data Model in this Project
 Our database schema is designed to model argumentative structures found in both datasets. The core of the schema revolves around Argumentative Discourse Units (ADUs), represented in the ADU table, which stores individual argumentative texts along with their type and associated domain. Each ADU belongs to a specific domain (e.g., debate topic or source context), modeled in the Domain table. To capture the relationships between ADUs, such as supporting or attacking, we use the Relationship table, which links a pair of ADUs and categorizes their argumentative relation (e.g., pro/con).
 
-More information and documentation of the database can be found in the [README and Wiki](https://github.com/Horizontal-Labs/Argument-Mining/blob/main/README.md) of the Argument Mining DB Repository.
+More information and documentation of the database can be found in the [Wiki](https://github.com/Horizontal-Labs/Argument-Mining/blob/main/README.md) of the Argument Mining DB Repository.
