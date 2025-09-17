@@ -1,1 +1,1 @@
-Welcome to the comprehensive documentation for training-zoo - a modular repository for Parameter-Efficient Fine-Tuning (PEFT) experiments on argument mining tasks!
+A modular training repository for experimenting with Parameter-Efficient Fine-Tuning (PEFT) techniques on transformer models for argument mining tasks. Features implementations across encoder models (RoBERTa, DeBERTa, ModernBERT) and decoder models (TinyLlama, Mistral) using LoRA adapters. Not all training approaches lead to final PEFT adapters (only TinyLlama & ModernBERT).
